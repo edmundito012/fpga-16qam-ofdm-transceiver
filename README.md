@@ -17,6 +17,7 @@
 | Archived BER evidence | Integrated trace and six AWGN scenarios recalculated |
 | Continuous integration | [Verification workflow](.github/workflows/verify.yml) |
 | Manual integrated Vivado/XSim regression (2026-12-17) | PASS: 1,024/1,024 bytes, 0/8,192 bit errors |
+| Fresh XSim CSV traces | All 3 match archived traces exactly (SHA-256 verified) |
 | Automated isolated Tcl regression | Not yet run end-to-end |
 | Physical FPGA / RF validation | Not demonstrated |
 
@@ -67,7 +68,7 @@ Zero observed errors in a finite 8,192-bit test does not establish a true channe
 
 ![Integrated regression evidence](docs/images/REGRESION_01_BER_CERO.png)
 
-The table above summarizes archived simulation data. On 2026-12-17 the integrated design was also reopened in Vivado 2026.1, the five IP simulation targets regenerated, and the behavioral testbench rerun manually. XSim reported 43 frames, 172 pilots, 43 phase estimates and 1,024 identical bytes (0 erroneous bits out of 8,192) for the +0.35 rad phase channel. [Sanitized console evidence](docs/evidence/xsim-regression-2026-12-17.txt). One pilot exceeded the diagnostic tolerance; the byte checks passed. Fresh CSV files have not yet been independently reviewed; neither an isolated batch Tcl run nor physical FPGA/RF validation is claimed.
+The table above summarizes archived simulation data. On 2026-12-17 the integrated design was also reopened in Vivado 2026.1, the five IP simulation targets regenerated, and the behavioral testbench rerun manually. XSim reported 43 frames, 172 pilots, 43 phase estimates and 1,024 identical bytes (0 erroneous bits out of 8,192) for the +0.35 rad phase channel. [Sanitized console evidence](docs/evidence/xsim-regression-2026-12-17.txt). One pilot exceeded the diagnostic tolerance; the byte checks passed. All three fresh CSV files (1,024 bytes, 43 phase estimates and 2,236 corrected I/Q records) match the archived copies byte for byte; the recovered bytes were independently compared against the HEX reference. [Detailed trace verification and SHA-256 hashes](docs/engineering-validation.md#independently-verified-fresh-csv-traces). The isolated batch Tcl flow and physical FPGA/RF validation remain pending.
 
 ## Repository layout
 
