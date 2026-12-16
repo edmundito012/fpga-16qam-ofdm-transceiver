@@ -1,5 +1,18 @@
 # FPGA 16-QAM OFDM Transceiver
 
+[![Repository verification](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/verify.yml/badge.svg)](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/verify.yml)
+
+**Engineering validation status:**
+
+| Check | Status |
+|---|---|
+| Static Vivado project paths | 7 projects, 346 explicit references checked |
+| Archived BER evidence | Integrated trace and six AWGN scenarios recalculated |
+| Continuous integration | [Verification workflow](.github/workflows/verify.yml) |
+| Clean Vivado rebuild and simulation | Pending |
+| Physical FPGA / RF validation | Not demonstrated |
+
+
 **VHDL · Vivado · MATLAB · Digital Communications · FPGA Design**
 
 An academic digital baseband communications project by **Edmundo Albarracín** (University of Alcalá, 2026). The system models an end-to-end image transmission chain using 16-QAM and OFDM, including a transmitter, receiver, pilot-assisted phase estimation, phase correction and bit-error-rate analysis.
