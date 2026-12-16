@@ -1,0 +1,44 @@
+# Vivado XSim integrated regression — sanitized transcript excerpt
+# Session: 2026-12-17, local time (Europe/Madrid).
+# Source: user-provided 6,373-line Vivado console log; selected lines in original order.
+# Machine identifiers, installation/license details and unrelated compilation output omitted.
+# Local repository paths replaced with <repo>; no new CSV contents are included here.
+# Manual GUI flow (open project, generate IP, launch_simulation, run all), not a batch Tcl pass.
+
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Current directory  : <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'cordic_rotate_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'cordic_phase_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'fft64_rx_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'ifft64_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'fifo_imagen'...
+INFO: [Vivado 12-5682] Launching behavioral simulation in '<repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/Sistema_16QAM_OFDM.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '<repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/Sistema_16QAM_OFDM.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '<repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/Sistema_16QAM_OFDM.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '<repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/Sistema_16QAM_OFDM.sim/sim_1/behav/xsim'
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:20 ; elapsed = 00:01:10 . Memory (MB): peak = 1963.918 ; gain = 27.688
+run all
+Warning: AVISO PILOTO: trama=14 pos=2 I=62 Q=92 desviacion_max=28
+Time: 115167078 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/MONITOR  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+Note: DIAGNOSTICO PILOTOS: fuera_+-24=1 desviacion_maxima=28
+Time: 338929488 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/STIMULUS  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+Note: TEST TX + CANAL + 2 IP CORDIC OFICIALES + RX BYTES SUPERADO
+Time: 338929488 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/STIMULUS  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+Note: 43 TRAMAS, 172 PILOTOS, 2064 DATOS / 16 PADDING
+Time: 338929488 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/STIMULUS  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+Note: 43 FASES POR IP ARCTAN, +0.35 rad COMPENSADOS POR IP ROTATE
+Time: 338929488 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/STIMULUS  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+Note: 2048 NIBBLES -> 1024 BYTES IDENTICOS A IMAGE_ROM
+Time: 338929488 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/STIMULUS  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+Note: 0 BITS ERRONEOS / 8192, BER=0 (IP OFICIALES; CANAL +0.35)
+Time: 338929488 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/STIMULUS  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+Note: CSV: bytes_rx_cordic_ip_vivado.csv; fases_cordic_ip_035_vivado.csv
+Time: 338929488 ps  Iteration: 0  Process: /tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/STIMULUS  File: <repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd
+$stop called at time : 338929488 ps : File "<repo>/PROYECTOS/Sistema_16QAM_OFDM_REGRESION/tb/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top.vhd" Line 239
+run: Time (s): cpu = 00:00:12 ; elapsed = 00:01:26 . Memory (MB): peak = 1963.918 ; gain = 0.000
