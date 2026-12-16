@@ -1,6 +1,31 @@
 # Engineering validation and resource analysis
 
-> This page documents archived reports and test data. Re-running Vivado synthesis, implementation and integrated simulation after cleanup is still required. No physical-board or RF validation is claimed.
+> This page documents archived reports and test data. Manual integrated XSim simulation after cleanup passed on 2026-12-17; the isolated Tcl flow and fresh synthesis/implementation are still pending. No physical-board or RF validation is claimed.
+
+## Reproduced integrated XSim regression — 2026-12-17
+
+**PASS (manual GUI flow, Vivado 2026.1).** The cleaned project was opened and simulation products regenerated for FIFO, FFT/IFFT and the two CORDIC IPs. The behavioral testbench executed with `run all` and stopped at 338.929488 µs simulated time.
+
+- 43 OFDM frames, 172 pilots, 43 phase estimates; +0.35 rad channel rotation.
+- 2,048 nibbles reconstructed into 1,024 bytes identical to IMAGE_ROM; 0/8,192 bit errors.
+- One diagnostic pilot exceeded the ±24 tolerance (frame 14, maximum deviation 28); the byte assertions still passed.
+- The independent-clock FIFO behavioral model does not model synchronizer delays; this is not physical CDC or board verification.
+
+[Sanitized Vivado console excerpt](evidence/xsim-regression-2026-12-17.txt).
+
+### Independently verified fresh CSV traces
+
+The three files supplied from the new simulation were compared against the repository's original archived copies **byte for byte**; all three matched exactly. They remain at their canonical paths, avoiding duplicate datasets. The counts, frame/position indices and 0-bit-error result were independently checked against the reference HEX.
+
+| Trace | Verified rows | SHA-256 (fresh and archived identical) |
+|---|---:|---|
+| [Recovered bytes](../PROYECTOS/Sistema_16QAM_OFDM_REGRESION/bytes_rx_cordic_ip_vivado.csv) | 1,024 | `38d478f67ef560942f706895f7167b9b7f2baf1c89f782cd554c5f12d0719f6b` |
+| [Phase estimates Q16](../PROYECTOS/Sistema_16QAM_OFDM_REGRESION/fases_cordic_ip_035_vivado.csv) | 43 | `34aea5fe559c1f34501ac834d898bd11f27d0b7590958ec43490c7311feade1d` |
+| [Corrected I/Q subcarriers](../PROYECTOS/Sistema_16QAM_OFDM_REGRESION/subportadoras_cordic_ip_035_vivado.csv) | 2,236 | `bf97d1c2e0387f563555d82ef7f1cef6c7f74a333e895304a2e28a360963e34f` |
+
+The corrected stream contains 52 positions per frame (43 × 52 = 2,236), four pilot entries per frame (172 total) and 2,064 data entries including padding. Q16 phase estimates span 0.295532–0.436646 rad (mean 0.366841 rad). Bit-exact trace agreement establishes reproducibility of this simulated scenario, not general channel performance.
+
+The isolated batch Tcl flow remains to be run end to end; fresh synthesis/routing and physical FPGA validation also remain pending.
 
 ## Reproduce from a fresh clone
 
@@ -69,7 +94,9 @@ Sources: [synthesis timing](../PROYECTOS/Sistema_16QAM_OFDM_REGRESION/resultados
 
 ## Remaining sign-off
 
-- [ ] Clean integrated XSim run with fresh trace, 43 frames and zero bit errors.
+- [x] Manual integrated XSim run with fresh trace, 43 frames and zero bit errors.
+- [x] Compare all three newly generated CSVs against archived traces.
+- [ ] Execute integrated Tcl runner from an isolated fresh clone.
 - [ ] Independently re-run configurable CP, cyclic ROM and IFFT/FFT test projects.
 - [ ] Fresh synthesis and routing; review timing and methodology reports.
 - [ ] Complete external timing constraints for the selected board/interface.
