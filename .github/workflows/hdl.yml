@@ -1,0 +1,36 @@
+name: Vendor-independent HDL tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hdl-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ghdl:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install GHDL and Tcl
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ghdl tcl
+          ghdl --version
+      - name: Run eight independent VHDL testbenches
+        run: bash scripts/run_ghdl_tests.sh
+      - name: Check integrated archived trace using Tcl
+        run: |
+          p=PROYECTOS/Sistema_16QAM_OFDM_REGRESION
+          tclsh scripts/run_vivado_regression.tcl --verify "$p/bytes_rx_cordic_ip_vivado.csv" "$p/matlab/imagen_32x32.hex"
