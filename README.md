@@ -4,7 +4,7 @@
 
 **Engineering case study:** [Results, BER and constellation plots, resource utilization, timing and reproduction guide](docs/engineering-validation.md).
 
-**GHDL:** [8/8 vendor-independent testbenches passed](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/runs/49926742926), including a new CP roundtrip test. The complete Vivado/XSim regression remains pending after cleanup.
+**GHDL:** [8/8 vendor-independent testbenches passed](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/runs/49926742926), including a new CP roundtrip test.
 
 
 [![Repository verification](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/verify.yml/badge.svg)](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/verify.yml)
@@ -16,7 +16,8 @@
 | Static Vivado project paths | 7 projects, 346 explicit references checked |
 | Archived BER evidence | Integrated trace and six AWGN scenarios recalculated |
 | Continuous integration | [Verification workflow](.github/workflows/verify.yml) |
-| Clean Vivado rebuild and simulation | Pending |
+| Manual integrated Vivado/XSim regression (2026-12-17) | PASS: 1,024/1,024 bytes, 0/8,192 bit errors |
+| Automated isolated Tcl regression | Not yet run end-to-end |
 | Physical FPGA / RF validation | Not demonstrated |
 
 
@@ -66,7 +67,7 @@ Zero observed errors in a finite 8,192-bit test does not establish a true channe
 
 ![Integrated regression evidence](docs/images/REGRESION_01_BER_CERO.png)
 
-These are archived simulation results, not a demonstration of physical FPGA operation or RF transmission. The repository cleanup has not been validated by a new Vivado or MATLAB run.
+The table above summarizes archived simulation data. On 2026-12-17 the integrated design was also reopened in Vivado 2026.1, the five IP simulation targets regenerated, and the behavioral testbench rerun manually. XSim reported 43 frames, 172 pilots, 43 phase estimates and 1,024 identical bytes (0 erroneous bits out of 8,192) for the +0.35 rad phase channel. [Sanitized console evidence](docs/evidence/xsim-regression-2026-12-17.txt). One pilot exceeded the diagnostic tolerance; the byte checks passed. Fresh CSV files have not yet been independently reviewed; neither an isolated batch Tcl run nor physical FPGA/RF validation is claimed.
 
 ## Repository layout
 
