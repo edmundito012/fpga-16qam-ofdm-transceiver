@@ -1,5 +1,12 @@
 # FPGA 16-QAM OFDM Transceiver
 
+[![Vendor-independent HDL tests](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/hdl.yml/badge.svg)](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/hdl.yml)
+
+**Engineering case study:** [Results, BER and constellation plots, resource utilization, timing and reproduction guide](docs/engineering-validation.md).
+
+**GHDL:** [8/8 vendor-independent testbenches passed](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/runs/49926742926), including a new CP roundtrip test. The complete Vivado/XSim regression remains pending after cleanup.
+
+
 [![Repository verification](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/verify.yml/badge.svg)](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/actions/workflows/verify.yml)
 
 **Engineering validation status:**
