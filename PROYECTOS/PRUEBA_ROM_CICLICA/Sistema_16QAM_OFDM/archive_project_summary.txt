@@ -1,0 +1,1 @@
+Original Vivado archive inventory omitted during repository cleanup (generated paths and local machine metadata). Retained this note because the project references the file.

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="rom_image_data_pkg" />
+            <top_module name="tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="139.801881 us"></ZoomEndTime>
+      <Cursor1Time time="359.929488 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="162"></NameColumnWidth>
+      <ValueColumnWidth column_width="74"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="46" />
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/clk_rom" type="logic">
+      <obj_property name="ElementShortName">clk_rom</obj_property>
+      <obj_property name="ObjectShortName">clk_rom</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/clk_proc" type="logic">
+      <obj_property name="ElementShortName">clk_proc</obj_property>
+      <obj_property name="ObjectShortName">clk_proc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/byte_ready" type="logic">
+      <obj_property name="ElementShortName">byte_ready</obj_property>
+      <obj_property name="ObjectShortName">byte_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/byte_data" type="array">
+      <obj_property name="ElementShortName">byte_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">byte_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/byte_valid" type="logic">
+      <obj_property name="ElementShortName">byte_valid</obj_property>
+      <obj_property name="ObjectShortName">byte_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/byte_last" type="logic">
+      <obj_property name="ElementShortName">byte_last</obj_property>
+      <obj_property name="ObjectShortName">byte_last</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/tx_done" type="logic">
+      <obj_property name="ElementShortName">tx_done</obj_property>
+      <obj_property name="ObjectShortName">tx_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/phase_channel_done" type="logic">
+      <obj_property name="ElementShortName">phase_channel_done</obj_property>
+      <obj_property name="ObjectShortName">phase_channel_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/cp_rem_done" type="logic">
+      <obj_property name="ElementShortName">cp_rem_done</obj_property>
+      <obj_property name="ObjectShortName">cp_rem_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/fft_done" type="logic">
+      <obj_property name="ElementShortName">fft_done</obj_property>
+      <obj_property name="ObjectShortName">fft_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/extract_done" type="logic">
+      <obj_property name="ElementShortName">extract_done</obj_property>
+      <obj_property name="ObjectShortName">extract_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/cordic_done" type="logic">
+      <obj_property name="ElementShortName">cordic_done</obj_property>
+      <obj_property name="ObjectShortName">cordic_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/qam_done" type="logic">
+      <obj_property name="ElementShortName">qam_done</obj_property>
+      <obj_property name="ObjectShortName">qam_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/bytes_done" type="logic">
+      <obj_property name="ElementShortName">bytes_done</obj_property>
+      <obj_property name="ObjectShortName">bytes_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/fifo_overflow" type="logic">
+      <obj_property name="ElementShortName">fifo_overflow</obj_property>
+      <obj_property name="ObjectShortName">fifo_overflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/fifo_underflow" type="logic">
+      <obj_property name="ElementShortName">fifo_underflow</obj_property>
+      <obj_property name="ObjectShortName">fifo_underflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/error_protocol" type="logic">
+      <obj_property name="ElementShortName">error_protocol</obj_property>
+      <obj_property name="ObjectShortName">error_protocol</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/extract_valid" type="logic">
+      <obj_property name="ElementShortName">extract_valid</obj_property>
+      <obj_property name="ObjectShortName">extract_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/extract_ready" type="logic">
+      <obj_property name="ElementShortName">extract_ready</obj_property>
+      <obj_property name="ObjectShortName">extract_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/extract_pilot" type="logic">
+      <obj_property name="ElementShortName">extract_pilot</obj_property>
+      <obj_property name="ObjectShortName">extract_pilot</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/correct_i" type="array">
+      <obj_property name="ElementShortName">correct_i[23:0]</obj_property>
+      <obj_property name="ObjectShortName">correct_i[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/correct_q" type="array">
+      <obj_property name="ElementShortName">correct_q[23:0]</obj_property>
+      <obj_property name="ObjectShortName">correct_q[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/correct_valid" type="logic">
+      <obj_property name="ElementShortName">correct_valid</obj_property>
+      <obj_property name="ObjectShortName">correct_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/correct_ready" type="logic">
+      <obj_property name="ElementShortName">correct_ready</obj_property>
+      <obj_property name="ObjectShortName">correct_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/correct_last" type="logic">
+      <obj_property name="ElementShortName">correct_last</obj_property>
+      <obj_property name="ObjectShortName">correct_last</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/correct_pilot" type="logic">
+      <obj_property name="ElementShortName">correct_pilot</obj_property>
+      <obj_property name="ObjectShortName">correct_pilot</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/phase_q16" type="array">
+      <obj_property name="ElementShortName">phase_q16[31:0]</obj_property>
+      <obj_property name="ObjectShortName">phase_q16[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/phase_valid" type="logic">
+      <obj_property name="ElementShortName">phase_valid</obj_property>
+      <obj_property name="ObjectShortName">phase_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/nibble_data" type="array">
+      <obj_property name="ElementShortName">nibble_data[3:0]</obj_property>
+      <obj_property name="ObjectShortName">nibble_data[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/nibble_valid" type="logic">
+      <obj_property name="ElementShortName">nibble_valid</obj_property>
+      <obj_property name="ObjectShortName">nibble_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/nibble_ready" type="logic">
+      <obj_property name="ElementShortName">nibble_ready</obj_property>
+      <obj_property name="ObjectShortName">nibble_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/nibble_last" type="logic">
+      <obj_property name="ElementShortName">nibble_last</obj_property>
+      <obj_property name="ObjectShortName">nibble_last</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/extractos" type="other">
+      <obj_property name="ElementShortName">extractos</obj_property>
+      <obj_property name="ObjectShortName">extractos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/extra_pilotos" type="other">
+      <obj_property name="ElementShortName">extra_pilotos</obj_property>
+      <obj_property name="ObjectShortName">extra_pilotos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/corregidos" type="other">
+      <obj_property name="ElementShortName">corregidos</obj_property>
+      <obj_property name="ObjectShortName">corregidos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/corr_pilotos" type="other">
+      <obj_property name="ElementShortName">corr_pilotos</obj_property>
+      <obj_property name="ObjectShortName">corr_pilotos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/nibbles" type="other">
+      <obj_property name="ElementShortName">nibbles</obj_property>
+      <obj_property name="ObjectShortName">nibbles</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/recibidos" type="other">
+      <obj_property name="ElementShortName">recibidos</obj_property>
+      <obj_property name="ObjectShortName">recibidos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/fases" type="other">
+      <obj_property name="ElementShortName">fases</obj_property>
+      <obj_property name="ObjectShortName">fases</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/pausas" type="other">
+      <obj_property name="ElementShortName">pausas</obj_property>
+      <obj_property name="ObjectShortName">pausas</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/test_done" type="logic">
+      <obj_property name="ElementShortName">test_done</obj_property>
+      <obj_property name="ObjectShortName">test_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/pilotos_fuera_24" type="other">
+      <obj_property name="ElementShortName">pilotos_fuera_24</obj_property>
+      <obj_property name="ObjectShortName">pilotos_fuera_24</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/maxima_desviacion_piloto" type="other">
+      <obj_property name="ElementShortName">maxima_desviacion_piloto</obj_property>
+      <obj_property name="ObjectShortName">maxima_desviacion_piloto</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/ROM_HALF" type="other">
+      <obj_property name="ElementShortName">ROM_HALF</obj_property>
+      <obj_property name="ObjectShortName">ROM_HALF</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top/PROC_HALF" type="other">
+      <obj_property name="ElementShortName">PROC_HALF</obj_property>
+      <obj_property name="ObjectShortName">PROC_HALF</obj_property>
+   </wvobject>
+</wave_config>

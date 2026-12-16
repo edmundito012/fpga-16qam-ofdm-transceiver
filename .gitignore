@@ -1,0 +1,26 @@
+# Vivado-generated output and caches
+.Xil/
+*.cache/
+*.gen/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.wdb
+*.wdf
+*.jou
+*.log
+*.logfile
+*.str
+*.bak*
+*.backup.*
+# MATLAB / editor / OS
+*.asv
+*.mex*
+__pycache__/
+.DS_Store
+Thumbs.db

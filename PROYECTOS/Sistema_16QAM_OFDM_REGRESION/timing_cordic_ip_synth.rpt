@@ -1,0 +1,1169 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Nov  5 21:51:25 2026
+| Host         : [redacted]
+| Command      : report_timing_summary -delay_type max -report_unconstrained -check_timing_verbose -file ./timing_cordic_ip_synth.rpt
+| Design       : rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top
+| Device       : 7vx485t-ffg1157
+| Speed File   : -1  PRODUCTION 1.12 2014-09-11
+| Design State : Synthesized
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (2)
+6. checking no_output_delay (113)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (2)
+------------------------------
+ There are 2 input ports with no input delay specified. (HIGH)
+
+byte_ready
+rst
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (113)
+---------------------------------
+ There are 113 ports with no output delay specified. (HIGH)
+
+byte_data[0]
+byte_data[1]
+byte_data[2]
+byte_data[3]
+byte_data[4]
+byte_data[5]
+byte_data[6]
+byte_data[7]
+byte_last
+byte_valid
+bytes_done
+cordic_done
+correct_i[0]
+correct_i[10]
+correct_i[11]
+correct_i[12]
+correct_i[13]
+correct_i[14]
+correct_i[15]
+correct_i[16]
+correct_i[17]
+correct_i[18]
+correct_i[19]
+correct_i[1]
+correct_i[20]
+correct_i[21]
+correct_i[22]
+correct_i[23]
+correct_i[2]
+correct_i[3]
+correct_i[4]
+correct_i[5]
+correct_i[6]
+correct_i[7]
+correct_i[8]
+correct_i[9]
+correct_last
+correct_pilot
+correct_q[0]
+correct_q[10]
+correct_q[11]
+correct_q[12]
+correct_q[13]
+correct_q[14]
+correct_q[15]
+correct_q[16]
+correct_q[17]
+correct_q[18]
+correct_q[19]
+correct_q[1]
+correct_q[20]
+correct_q[21]
+correct_q[22]
+correct_q[23]
+correct_q[2]
+correct_q[3]
+correct_q[4]
+correct_q[5]
+correct_q[6]
+correct_q[7]
+correct_q[8]
+correct_q[9]
+correct_ready
+correct_valid
+cp_rem_done
+error_protocol
+extract_done
+extract_pilot
+extract_ready
+extract_valid
+fft_done
+fifo_overflow
+fifo_underflow
+nibble_data[0]
+nibble_data[1]
+nibble_data[2]
+nibble_data[3]
+nibble_last
+nibble_ready
+nibble_valid
+phase_channel_done
+phase_q16[10]
+phase_q16[11]
+phase_q16[12]
+phase_q16[13]
+phase_q16[14]
+phase_q16[15]
+phase_q16[16]
+phase_q16[17]
+phase_q16[18]
+phase_q16[19]
+phase_q16[20]
+phase_q16[21]
+phase_q16[22]
+phase_q16[23]
+phase_q16[24]
+phase_q16[25]
+phase_q16[26]
+phase_q16[27]
+phase_q16[28]
+phase_q16[29]
+phase_q16[30]
+phase_q16[31]
+phase_q16[3]
+phase_q16[4]
+phase_q16[5]
+phase_q16[6]
+phase_q16[7]
+phase_q16[8]
+phase_q16[9]
+phase_valid
+qam_done
+tx_done
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+     -6.925     -622.217                     98                27199        1.425        0.000                       0                 11390  
+
+
+Timing constraints are not met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock     Waveform(ns)         Period(ns)      Frequency(MHz)
+-----     ------------         ----------      --------------
+clk_proc  {0.000 2.359}        4.717           211.999         
+clk_rom   {0.000 8.929}        17.857          56.000          
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk_proc           -6.925     -622.217                     98                26955        1.425        0.000                       0                 11264  
+clk_rom            14.389        0.000                      0                  222        8.148        0.000                       0                   126  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------  
+clk_rom       clk_proc           17.224        0.000                      0                   11  
+clk_proc      clk_rom             4.084        0.000                      0                   11  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                      clk_proc      
+(none)        clk_rom       clk_proc      
+(none)                      clk_rom       
+(none)        clk_proc      clk_rom       
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+(none)        clk_proc                    
+(none)        clk_rom                     
+(none)                      clk_proc      
+(none)                      clk_rom       
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_proc
+  To Clock:  clk_proc
+
+Setup :           98  Failing Endpoints,  Worst Slack       -6.925ns,  Total Violation     -622.217ns
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        1.425ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (VIOLATED) :        -6.925ns  (required time - arrival time)
+  Source:                 TX_CHANNEL_RX_EXTRACT/TX/CP/output_index_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Destination:            TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[0]/S
+                            (rising edge-triggered cell FDSE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Path Group:             clk_proc
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.717ns  (clk_proc rise@4.717ns - clk_proc rise@0.000ns)
+  Data Path Delay:        11.092ns  (logic 6.970ns (62.840%)  route 4.122ns (37.160%))
+  Logic Levels:           18  (CARRY4=10 DSP48E1=2 LUT1=1 LUT2=3 LUT3=1 RAMD64E=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns = ( 6.424 - 4.717 ) 
+    Source Clock Delay      (SCD):    2.013ns
+    Clock Pessimism Removal (CPR):    0.161ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_proc rise edge)
+                                                      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_proc
+                         net (fo=0)                   0.000     0.000    clk_proc
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  clk_proc_IBUF_inst/O
+                         net (fo=1, unplaced)         0.584     1.309    clk_proc_IBUF
+                         BUFG (Prop_bufg_I_O)         0.120     1.429 r  clk_proc_IBUF_BUFG_inst/O
+                         net (fo=11263, unplaced)     0.584     2.013    TX_CHANNEL_RX_EXTRACT/TX/CP/clk_proc_IBUF_BUFG
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/CP/output_index_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.269     2.282 r  TX_CHANNEL_RX_EXTRACT/TX/CP/output_index_reg[5]/Q
+                         net (fo=5, unplaced)         0.378     2.660    TX_CHANNEL_RX_EXTRACT/TX/CP/output_index_reg_n_0_[5]
+                         LUT2 (Prop_lut2_I0_O)        0.153     2.813 r  TX_CHANNEL_RX_EXTRACT/TX/CP/buffer_q_reg_0_63_0_2_i_2/O
+                         net (fo=48, unplaced)        0.421     3.234    TX_CHANNEL_RX_EXTRACT/TX/CP/buffer_i_reg_0_63_21_23/ADDRC5
+                         RAMD64E (Prop_ramd64e_RADR5_O)
+                                                      0.053     3.287 r  TX_CHANNEL_RX_EXTRACT/TX/CP/buffer_i_reg_0_63_21_23/RAMC/O
+                         net (fo=1, unplaced)         0.340     3.627    TX_CHANNEL_RX_EXTRACT/TX/CP/out_i0[23]
+                         LUT2 (Prop_lut2_I1_O)        0.053     3.680 r  TX_CHANNEL_RX_EXTRACT/TX/CP/ARG_i_1/O
+                         net (fo=14, unplaced)        0.584     4.264    TX_CHANNEL_RX_EXTRACT/CHANNEL/A[23]
+                         DSP48E1 (Prop_dsp48e1_A[29]_P[39])
+                                                      3.255     7.519 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/ARG/P[39]
+                         net (fo=9, unplaced)         0.584     8.102    TX_CHANNEL_RX_EXTRACT/CHANNEL/ARG_n_66
+                         DSP48E1 (Prop_dsp48e1_C[47]_P[14])
+                                                      1.542     9.644 f  TX_CHANNEL_RX_EXTRACT/CHANNEL/ARG__0/P[14]
+                         net (fo=2, unplaced)         0.584    10.228    TX_CHANNEL_RX_EXTRACT/CHANNEL/ARG__0_n_91
+                         LUT1 (Prop_lut1_I0_O)        0.053    10.281 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg[1]_i_3/O
+                         net (fo=1, unplaced)         0.000    10.281    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg[1]_i_3_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.310    10.591 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[1]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.008    10.599    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[1]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060    10.659 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[5]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    10.659    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[5]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060    10.719 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[9]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    10.719    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[9]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060    10.779 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[13]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    10.779    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[13]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060    10.839 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[17]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    10.839    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[17]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060    10.899 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[21]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000    10.899    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[21]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.189    11.088 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[22]_i_6/O[3]
+                         net (fo=35, unplaced)        0.431    11.519    TX_CHANNEL_RX_EXTRACT/CHANNEL/RESIZE0
+                         LUT2 (Prop_lut2_I1_O)        0.151    11.670 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg[22]_i_22/O
+                         net (fo=1, unplaced)         0.000    11.670    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg[22]_i_22_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.322    11.992 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[22]_i_12/CO[3]
+                         net (fo=1, unplaced)         0.008    12.000    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[22]_i_12_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060    12.060 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[22]_i_7/CO[3]
+                         net (fo=1, unplaced)         0.000    12.060    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[22]_i_7_n_0
+                         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.107    12.167 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[22]_i_4/CO[1]
+                         net (fo=2, unplaced)         0.251    12.418    TX_CHANNEL_RX_EXTRACT/CHANNEL/rotate_axis10_in
+                         LUT3 (Prop_lut3_I2_O)        0.153    12.571 r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg[22]_i_1/O
+                         net (fo=23, unplaced)        0.534    13.105    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg[22]_i_1_n_0
+                         FDSE                                         r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[0]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_proc rise edge)
+                                                      4.717     4.717 r  <hidden>
+                                                      0.000     4.717 r  clk_proc
+                         net (fo=0)                   0.000     4.717    clk_proc
+                         IBUF (Prop_ibuf_I_O)         0.600     5.317 r  clk_proc_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554     5.872    clk_proc_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113     5.985 r  clk_proc_IBUF_BUFG_inst/O
+                         net (fo=11263, unplaced)     0.439     6.424    TX_CHANNEL_RX_EXTRACT/CHANNEL/clk_proc_IBUF_BUFG
+                         FDSE                                         r  TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[0]/C
+                         clock pessimism              0.161     6.585    <hidden>
+                         clock uncertainty           -0.035     6.550    <hidden>
+                         FDSE (Setup_fdse_C_S)       -0.370     6.180    TX_CHANNEL_RX_EXTRACT/CHANNEL/i_reg_reg[0]
+  -------------------------------------------------------------------
+                         required time                          6.180    <hidden>
+                         arrival time                         -13.105    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -6.925    <hidden>
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_proc
+Waveform(ns):       { 0.000 2.359 }
+Period(ns):         4.717
+Sources:            { clk_proc }
+
+Check Type        Corner  Lib Pin      Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     DSP48E1/CLK  n/a            3.292         4.717       1.425                CORDIC_RX/U_ROTADOR/U_CORDIC_ROTATE/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+Low Pulse Width   Slow    RAMD64E/CLK  n/a            0.910         2.358       1.448                CORDIC_RX/buf_i_reg_r1_0_63_0_2/RAMA/CLK
+High Pulse Width  Slow    RAMD64E/CLK  n/a            0.910         2.359       1.448                CORDIC_RX/buf_i_reg_r1_0_63_0_2/RAMA/CLK
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_rom
+  To Clock:  clk_rom
+
+Setup :            0  Failing Endpoints,  Worst Slack       14.389ns,  Total Violation        0.000ns
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        8.148ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             14.389ns  (required time - arrival time)
+  Source:                 TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg/CLKARDCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/DEVICE_7SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM18.ram/DIADI[0]
+                            (rising edge-triggered cell RAMB18E1 clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Path Group:             clk_rom
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            17.857ns  (clk_rom rise@17.857ns - clk_rom rise@0.000ns)
+  Data Path Delay:        2.664ns  (logic 2.080ns (78.091%)  route 0.584ns (21.909%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns = ( 19.564 - 17.857 ) 
+    Source Clock Delay      (SCD):    2.013ns
+    Clock Pessimism Removal (CPR):    0.161ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_rom rise edge)    0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_rom
+                         net (fo=0)                   0.000     0.000    clk_rom
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  clk_rom_IBUF_inst/O
+                         net (fo=1, unplaced)         0.584     1.309    clk_rom_IBUF
+                         BUFG (Prop_bufg_I_O)         0.120     1.429 r  clk_rom_IBUF_BUFG_inst/O
+                         net (fo=125, unplaced)       0.584     2.013    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/clk
+                         RAMB18E1                                     r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg/CLKARDCLK
+  -------------------------------------------------------------------    -------------------
+                         RAMB18E1 (Prop_ramb18e1_CLKARDCLK_DOADO[0])
+                                                      2.080     4.093 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg/DOADO[0]
+                         net (fo=1, unplaced)         0.584     4.677    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/dina[0]
+                         RAMB18E1                                     r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/DEVICE_7SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM18.ram/DIADI[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_rom rise edge)   17.857    17.857 r  <hidden>
+                                                      0.000    17.857 r  clk_rom
+                         net (fo=0)                   0.000    17.857    clk_rom
+                         IBUF (Prop_ibuf_I_O)         0.600    18.457 r  clk_rom_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554    19.012    clk_rom_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113    19.125 r  clk_rom_IBUF_BUFG_inst/O
+                         net (fo=125, unplaced)       0.439    19.564    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/clka
+                         RAMB18E1                                     r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/DEVICE_7SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM18.ram/CLKARDCLK
+                         clock pessimism              0.161    19.725    <hidden>
+                         clock uncertainty           -0.035    19.690    <hidden>
+                         RAMB18E1 (Setup_ramb18e1_CLKARDCLK_DIADI[0])
+                                                     -0.624    19.066    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/DEVICE_7SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM18.ram
+  -------------------------------------------------------------------
+                         required time                         19.066    <hidden>
+                         arrival time                          -4.677    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 14.389    <hidden>
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_rom
+Waveform(ns):       { 0.000 8.929 }
+Period(ns):         17.857
+Sources:            { clk_rom }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location  Pin
+Min Period        n/a     RAMB18E1/CLKARDCLK  n/a            2.183         17.857      15.674               TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/prim_noinit.ram/DEVICE_7SERIES.NO_BMM_INFO.SDP.SIMPLE_PRIM18.ram/CLKARDCLK
+Low Pulse Width   Slow    SRL16E/CLK          n/a            0.780         8.929       8.149                TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/SAFETY_CKT_GEN.RSTA_SHFT_REG_reg[3]_srl3/CLK
+High Pulse Width  Slow    SRL16E/CLK          n/a            0.780         8.929       8.149                TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/inst_blk_mem_gen/gnbram.gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/SAFETY_CKT_GEN.RSTA_SHFT_REG_reg[3]_srl3/CLK
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_rom
+  To Clock:  clk_proc
+
+Setup :            0  Failing Endpoints,  Worst Slack       17.224ns,  Total Violation        0.000ns
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             17.224ns  (required time - arrival time)
+  Source:                 TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Path Group:             clk_proc
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            17.857ns  (MaxDelay Path 17.857ns)
+  Data Path Delay:        0.511ns  (logic 0.269ns (52.642%)  route 0.242ns (47.358%))
+  Logic Levels:           0  
+  Timing Exception:       MaxDelay Path 17.857ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE (Prop_fdre_C_Q)         0.269     0.269 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, unplaced)         0.242     0.511    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   17.857    17.857    <hidden>
+                         FDRE (Setup_fdre_C_D)       -0.122    17.735    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                         17.735    <hidden>
+                         arrival time                          -0.511    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 17.224    <hidden>
+
+
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_proc
+  To Clock:  clk_rom
+
+Setup :            0  Failing Endpoints,  Worst Slack        4.084ns,  Total Violation        0.000ns
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             4.084ns  (required time - arrival time)
+  Source:                 TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Path Group:             clk_rom
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.717ns  (MaxDelay Path 4.717ns)
+  Data Path Delay:        0.511ns  (logic 0.269ns (52.642%)  route 0.242ns (47.358%))
+  Logic Levels:           0  
+  Timing Exception:       MaxDelay Path 4.717ns -datapath_only
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE (Prop_fdre_C_Q)         0.269     0.269 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, unplaced)         0.242     0.511    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                    4.717     4.717    <hidden>
+                         FDRE (Setup_fdre_C_D)       -0.122     4.595    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          4.595    <hidden>
+                         arrival time                          -0.511    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  4.084    <hidden>
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk_proc
+
+Max Delay             1 Endpoint
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        1.309ns  (logic 0.726ns (55.429%)  route 0.584ns (44.571%))
+  Logic Levels:           1  (IBUF=1)
+  Clock Path Skew:        1.707ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  rst
+                         net (fo=0)                   0.000     0.000    rst
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  rst_IBUF_inst/O
+                         net (fo=983, unplaced)       0.584     1.309    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_proc rise edge)
+                                                      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_proc
+                         net (fo=0)                   0.000     0.000    clk_proc
+                         IBUF (Prop_ibuf_I_O)         0.600     0.600 r  clk_proc_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554     1.155    clk_proc_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113     1.268 r  clk_proc_IBUF_BUFG_inst/O
+                         net (fo=11263, unplaced)     0.439     1.707    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk_rom
+  To Clock:  clk_proc
+
+Max Delay             1 Endpoint
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        0.587ns  (logic 0.269ns (45.826%)  route 0.318ns (54.174%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.306ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns
+    Source Clock Delay      (SCD):    2.013ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_rom rise edge)    0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_rom
+                         net (fo=0)                   0.000     0.000    clk_rom
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  clk_rom_IBUF_inst/O
+                         net (fo=1, unplaced)         0.584     1.309    clk_rom_IBUF
+                         BUFG (Prop_bufg_I_O)         0.120     1.429 r  clk_rom_IBUF_BUFG_inst/O
+                         net (fo=125, unplaced)       0.584     2.013    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.269     2.282 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=39, unplaced)        0.318     2.600    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_proc rise edge)
+                                                      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_proc
+                         net (fo=0)                   0.000     0.000    clk_proc
+                         IBUF (Prop_ibuf_I_O)         0.600     0.600 r  clk_proc_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554     1.155    clk_proc_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113     1.268 r  clk_proc_IBUF_BUFG_inst/O
+                         net (fo=11263, unplaced)     0.439     1.707    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk_rom
+
+Max Delay             1 Endpoint
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        1.309ns  (logic 0.726ns (55.429%)  route 0.584ns (44.571%))
+  Logic Levels:           1  (IBUF=1)
+  Clock Path Skew:        1.707ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  rst
+                         net (fo=0)                   0.000     0.000    rst
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  rst_IBUF_inst/O
+                         net (fo=983, unplaced)       0.584     1.309    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_rom rise edge)    0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_rom
+                         net (fo=0)                   0.000     0.000    clk_rom
+                         IBUF (Prop_ibuf_I_O)         0.600     0.600 r  clk_rom_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554     1.155    clk_rom_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113     1.268 r  clk_rom_IBUF_BUFG_inst/O
+                         net (fo=125, unplaced)       0.439     1.707    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk_proc
+  To Clock:  clk_rom
+
+Max Delay             1 Endpoint
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        0.581ns  (logic 0.269ns (46.299%)  route 0.312ns (53.701%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.306ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns
+    Source Clock Delay      (SCD):    2.013ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_proc rise edge)
+                                                      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_proc
+                         net (fo=0)                   0.000     0.000    clk_proc
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  clk_proc_IBUF_inst/O
+                         net (fo=1, unplaced)         0.584     1.309    clk_proc_IBUF
+                         BUFG (Prop_bufg_I_O)         0.120     1.429 r  clk_proc_IBUF_BUFG_inst/O
+                         net (fo=11263, unplaced)     0.584     2.013    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.269     2.282 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=30, unplaced)        0.312     2.594    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_rom rise edge)    0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_rom
+                         net (fo=0)                   0.000     0.000    clk_rom
+                         IBUF (Prop_ibuf_I_O)         0.600     0.600 r  clk_rom_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554     1.155    clk_rom_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113     1.268 r  clk_rom_IBUF_BUFG_inst/O
+                         net (fo=125, unplaced)       0.439     1.707    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay             2 Endpoints
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 byte_ready
+                            (input port)
+  Destination:            nibble_ready
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        4.251ns  (logic 3.083ns (72.542%)  route 1.167ns (27.458%))
+  Logic Levels:           3  (IBUF=1 LUT3=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  byte_ready
+                         net (fo=0)                   0.000     0.000    byte_ready
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  byte_ready_IBUF_inst/O
+                         net (fo=11, unplaced)        0.584     1.309    BYTES_RX/byte_ready_IBUF
+                         LUT3 (Prop_lut3_I1_O)        0.065     1.374 r  BYTES_RX/nibble_ready_OBUF_inst_i_1/O
+                         net (fo=1, unplaced)         0.584     1.958    nibble_ready_OBUF
+                         OBUF (Prop_obuf_I_O)         2.293     4.251 r  nibble_ready_OBUF_inst/O
+                         net (fo=0)                   0.000     4.251    nibble_ready
+                                                                      r  nibble_ready
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk_proc
+  To Clock:  
+
+Max Delay           112 Endpoints
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 CORDIC_RX/U_ROTADOR/U_CORDIC_ROTATE/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Destination:            correct_i[23]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        7.895ns  (logic 5.009ns (63.439%)  route 2.887ns (36.561%))
+  Logic Levels:           15  (CARRY4=10 LUT1=2 LUT2=1 LUT4=1 OBUF=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_proc rise edge)
+                                                      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_proc
+                         net (fo=0)                   0.000     0.000    clk_proc
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  clk_proc_IBUF_inst/O
+                         net (fo=1, unplaced)         0.584     1.309    clk_proc_IBUF
+                         BUFG (Prop_bufg_I_O)         0.120     1.429 r  clk_proc_IBUF_BUFG_inst/O
+                         net (fo=11263, unplaced)     0.584     2.013    CORDIC_RX/U_ROTADOR/U_CORDIC_ROTATE/U0/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  CORDIC_RX/U_ROTADOR/U_CORDIC_ROTATE/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.281     2.294 f  CORDIC_RX/U_ROTADOR/U_CORDIC_ROTATE/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, unplaced)         0.242     2.536    CORDIC_RX/U_ROTADOR/m_data[0]
+                         LUT1 (Prop_lut1_I0_O)        0.153     2.689 r  CORDIC_RX/U_ROTADOR/i__carry_i_1__4/O
+                         net (fo=3, unplaced)         0.265     2.954    CORDIC_RX/U_ROTADOR/i__carry_i_1__4_n_0
+                         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.359     3.313 r  CORDIC_RX/U_ROTADOR/i__carry_i_6__2/CO[3]
+                         net (fo=1, unplaced)         0.008     3.321    CORDIC_RX/U_ROTADOR/i__carry_i_6__2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060     3.381 r  CORDIC_RX/U_ROTADOR/i__carry__0_i_5__1/CO[3]
+                         net (fo=1, unplaced)         0.000     3.381    CORDIC_RX/U_ROTADOR/i__carry__0_i_5__1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060     3.441 r  CORDIC_RX/U_ROTADOR/i__carry__1_i_5/CO[3]
+                         net (fo=1, unplaced)         0.000     3.441    CORDIC_RX/U_ROTADOR/i__carry__1_i_5_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.060     3.501 r  CORDIC_RX/U_ROTADOR/i__carry__2_i_1/CO[3]
+                         net (fo=27, unplaced)        0.792     4.293    CORDIC_RX/U_ROTADOR/i__carry__2_i_1_n_0
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.269     4.562 r  CORDIC_RX/U_ROTADOR/_inferred__8/i__carry__2/CO[3]
+                         net (fo=1, unplaced)         0.000     4.562    CORDIC_RX/U_ROTADOR/_inferred__8/i__carry__2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.107     4.669 r  CORDIC_RX/U_ROTADOR/_inferred__8/i__carry__3/CO[1]
+                         net (fo=11, unplaced)        0.286     4.955    CORDIC_RX/U_ROTADOR/_inferred__8/i__carry__3_n_2
+                         LUT2 (Prop_lut2_I1_O)        0.153     5.108 r  CORDIC_RX/U_ROTADOR/correct_i_OBUF[16]_inst_i_16/O
+                         net (fo=1, unplaced)         0.000     5.108    CORDIC_RX/U_ROTADOR/correct_i_OBUF[16]_inst_i_16_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.310     5.418 r  CORDIC_RX/U_ROTADOR/correct_i_OBUF[16]_inst_i_12/CO[3]
+                         net (fo=1, unplaced)         0.000     5.418    CORDIC_RX/U_ROTADOR/correct_i_OBUF[16]_inst_i_12_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.145     5.563 f  CORDIC_RX/U_ROTADOR/correct_i_OBUF[20]_inst_i_12/O[2]
+                         net (fo=1, unplaced)         0.339     5.902    CORDIC_RX/U_ROTADOR/correct_i_OBUF[20]_inst_i_12_n_5
+                         LUT1 (Prop_lut1_I0_O)        0.152     6.054 r  CORDIC_RX/U_ROTADOR/correct_i_OBUF[20]_inst_i_6/O
+                         net (fo=1, unplaced)         0.000     6.054    CORDIC_RX/U_ROTADOR/correct_i_OBUF[20]_inst_i_6_n_0
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.310     6.364 r  CORDIC_RX/U_ROTADOR/correct_i_OBUF[20]_inst_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     6.364    CORDIC_RX/U_ROTADOR/correct_i_OBUF[20]_inst_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.145     6.509 r  CORDIC_RX/U_ROTADOR/correct_i_OBUF[23]_inst_i_3/O[2]
+                         net (fo=6, unplaced)         0.371     6.880    CORDIC_RX/U_ROTADOR/z0[23]
+                         LUT4 (Prop_lut4_I3_O)        0.152     7.032 r  CORDIC_RX/U_ROTADOR/correct_i_OBUF[23]_inst_i_1/O
+                         net (fo=2, unplaced)         0.584     7.616    correct_i_OBUF[23]
+                         OBUF (Prop_obuf_I_O)         2.293     9.909 r  correct_i_OBUF[23]_inst/O
+                         net (fo=0)                   0.000     9.909    correct_i[23]
+                                                                      r  correct_i[23]
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk_rom
+  To Clock:  
+
+Max Delay             1 Endpoint
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Destination:            fifo_overflow
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        3.250ns  (logic 2.667ns (82.046%)  route 0.584ns (17.954%))
+  Logic Levels:           1  (OBUF=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_rom rise edge)    0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_rom
+                         net (fo=0)                   0.000     0.000    clk_rom
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  clk_rom_IBUF_inst/O
+                         net (fo=1, unplaced)         0.584     1.309    clk_rom_IBUF
+                         BUFG (Prop_bufg_I_O)         0.120     1.429 r  clk_rom_IBUF_BUFG_inst/O
+                         net (fo=125, unplaced)       0.584     2.013    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         FDRE                                         r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_fdre_C_Q)         0.269     2.282 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/FIFO_U/U0/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, unplaced)         0.584     2.866    fifo_overflow_OBUF
+                         OBUF (Prop_obuf_I_O)         2.398     5.264 r  fifo_overflow_OBUF_inst/O
+                         net (fo=0)                   0.000     5.264    fifo_overflow
+                                                                      r  fifo_overflow
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk_proc
+
+Max Delay          2244 Endpoints
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 byte_ready
+                            (input port)
+  Destination:            CORDIC_RX/FSM_onehot_state_reg[0]/CE
+                            (rising edge-triggered cell FDSE clocked by clk_proc  {rise@0.000ns fall@2.359ns period=4.717ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.991ns  (logic 0.938ns (31.349%)  route 2.054ns (68.651%))
+  Logic Levels:           5  (IBUF=1 LUT4=1 LUT5=1 LUT6=2)
+  Clock Path Skew:        1.707ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  byte_ready
+                         net (fo=0)                   0.000     0.000    byte_ready
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  byte_ready_IBUF_inst/O
+                         net (fo=11, unplaced)        0.584     1.309    BYTES_RX/byte_ready_IBUF
+                         LUT4 (Prop_lut4_I1_O)        0.053     1.362 r  BYTES_RX/U_CORDIC_ROTATE_i_4/O
+                         net (fo=2, unplaced)         0.351     1.713    CORDIC_RX/U_ROTADOR/position_reg[5]_0
+                         LUT5 (Prop_lut5_I4_O)        0.053     1.766 r  CORDIC_RX/U_ROTADOR/position[5]_i_1/O
+                         net (fo=19, unplaced)        0.399     2.165    CORDIC_RX/U_ROTADOR/FSM_onehot_state_reg[4]_0
+                         LUT6 (Prop_lut6_I5_O)        0.053     2.218 r  CORDIC_RX/U_ROTADOR/FSM_onehot_state[6]_i_6/O
+                         net (fo=1, unplaced)         0.340     2.558    CORDIC_RX/U_ESTIMADOR/FSM_onehot_state_reg[0]_0
+                         LUT6 (Prop_lut6_I5_O)        0.053     2.611 r  CORDIC_RX/U_ESTIMADOR/FSM_onehot_state[6]_i_1/O
+                         net (fo=7, unplaced)         0.380     2.991    CORDIC_RX/state[0]
+                         FDSE                                         r  CORDIC_RX/FSM_onehot_state_reg[0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_proc rise edge)
+                                                      0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_proc
+                         net (fo=0)                   0.000     0.000    clk_proc
+                         IBUF (Prop_ibuf_I_O)         0.600     0.600 r  clk_proc_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554     1.155    clk_proc_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113     1.268 r  clk_proc_IBUF_BUFG_inst/O
+                         net (fo=11263, unplaced)     0.439     1.707    CORDIC_RX/clk_proc_IBUF_BUFG
+                         FDSE                                         r  CORDIC_RX/FSM_onehot_state_reg[0]/C
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk_rom
+
+Max Delay            18 Endpoints
+Min Delay             0 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg/ENARDEN
+                            (rising edge-triggered cell RAMB18E1 clocked by clk_rom  {rise@0.000ns fall@8.929ns period=17.857ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        1.946ns  (logic 0.779ns (40.020%)  route 1.167ns (59.980%))
+  Logic Levels:           2  (IBUF=1 LUT2=1)
+  Clock Path Skew:        1.707ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.707ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  rst
+                         net (fo=0)                   0.000     0.000    rst
+                         IBUF (Prop_ibuf_I_O)         0.726     0.726 r  rst_IBUF_inst/O
+                         net (fo=983, unplaced)       0.584     1.309    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/rst_IBUF
+                         LUT2 (Prop_lut2_I0_O)        0.053     1.362 r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg_i_1/O
+                         net (fo=1, unplaced)         0.584     1.946    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg_i_1_n_0
+                         RAMB18E1                                     r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg/ENARDEN
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_rom rise edge)    0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk_rom
+                         net (fo=0)                   0.000     0.000    clk_rom
+                         IBUF (Prop_ibuf_I_O)         0.600     0.600 r  clk_rom_IBUF_inst/O
+                         net (fo=1, unplaced)         0.554     1.155    clk_rom_IBUF
+                         BUFG (Prop_bufg_I_O)         0.113     1.268 r  clk_rom_IBUF_BUFG_inst/O
+                         net (fo=125, unplaced)       0.439     1.707    TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/clk
+                         RAMB18E1                                     r  TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg/CLKARDCLK
+
+
+
+
+

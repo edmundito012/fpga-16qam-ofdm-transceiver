@@ -1,0 +1,24 @@
+EVIDENCIAS VISUALES DEL RECEPTOR 16-QAM-OFDM
+
+ORIGEN
+Extraido de ENTREGA_OFDM_FINAL.zip entregado por el estudiante.
+Archivos de entrada: matlab/imagen_32x32.hex, evidencias_RX/t8_bytes_cordic_ip_05.csv y _20.csv.
+
+METODO
+Se comprueban 1024 indices y 1024 bytes esperados contra la ROM.
+Se calcula BER exacto con XOR de cada byte y recuento de bits.
+Se reconstruye la imagen en orden de columnas (igual que reshape(...,32,32) en MATLAB).
+No se ha aplicado interpolacion ni se han alterado los valores de los pixeles originales.
+Las imagenes RX_05dB.png y RX_20dB.png son realmente de 32x32 pixeles.
+El PNG de comparacion es una presentacion ampliada por vecino mas proximo.
+
+RESULTADOS
+5 dB:  1640 / 8192 bits erroneos, BER = 0.2001953125, 855 pixeles distintos.
+20 dB: 15 / 8192 bits erroneos, BER = 0.0018310547, 13 pixeles distintos.
+
+REPRODUCIBILIDAD
+Abrir en MATLAB 'generar_imagenes_rx.m' y ejecutarlo, dejando los tres archivos de datos junto al script.
+
+PARA LA ENTREGA FINAL
+Copiar estos archivos (o la carpeta completa) dentro de las evidencias del ZIP de entrega.
+La prueba ideal BER=0 es diferente: sus evidencias se guardan aparte en 'evidencias_BER0'.

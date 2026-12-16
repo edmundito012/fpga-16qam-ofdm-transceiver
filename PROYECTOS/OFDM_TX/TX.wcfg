@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_rom_fifo_qam_ofdm_ifft_cp_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="rom_image_data_pkg" />
+            <top_module name="tb_rom_fifo_qam_ofdm_ifft_cp_top" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="247.097206 us"></ZoomEndTime>
+      <Cursor1Time time="639.246726 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="167"></NameColumnWidth>
+      <ValueColumnWidth column_width="74"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="19" />
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/clk_rom" type="logic">
+      <obj_property name="ElementShortName">clk_rom</obj_property>
+      <obj_property name="ObjectShortName">clk_rom</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/clk_proc" type="logic">
+      <obj_property name="ElementShortName">clk_proc</obj_property>
+      <obj_property name="ObjectShortName">clk_proc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/sample_ready" type="logic">
+      <obj_property name="ElementShortName">sample_ready</obj_property>
+      <obj_property name="ObjectShortName">sample_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/sample_i" type="array">
+      <obj_property name="ElementShortName">sample_i[23:0]</obj_property>
+      <obj_property name="ObjectShortName">sample_i[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/sample_q" type="array">
+      <obj_property name="ElementShortName">sample_q[23:0]</obj_property>
+      <obj_property name="ObjectShortName">sample_q[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/sample_valid" type="logic">
+      <obj_property name="ElementShortName">sample_valid</obj_property>
+      <obj_property name="ObjectShortName">sample_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/sample_last" type="logic">
+      <obj_property name="ElementShortName">sample_last</obj_property>
+      <obj_property name="ObjectShortName">sample_last</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/tx_done" type="logic">
+      <obj_property name="ElementShortName">tx_done</obj_property>
+      <obj_property name="ObjectShortName">tx_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/fifo_overflow" type="logic">
+      <obj_property name="ElementShortName">fifo_overflow</obj_property>
+      <obj_property name="ObjectShortName">fifo_overflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/fifo_underflow" type="logic">
+      <obj_property name="ElementShortName">fifo_underflow</obj_property>
+      <obj_property name="ObjectShortName">fifo_underflow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/error_protocol" type="logic">
+      <obj_property name="ElementShortName">error_protocol</obj_property>
+      <obj_property name="ObjectShortName">error_protocol</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/recibidos" type="other">
+      <obj_property name="ElementShortName">recibidos</obj_property>
+      <obj_property name="ObjectShortName">recibidos</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/tramas" type="other">
+      <obj_property name="ElementShortName">tramas</obj_property>
+      <obj_property name="ObjectShortName">tramas</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/test_done" type="logic">
+      <obj_property name="ElementShortName">test_done</obj_property>
+      <obj_property name="ObjectShortName">test_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/ROM_HALF" type="other">
+      <obj_property name="ElementShortName">ROM_HALF</obj_property>
+      <obj_property name="ObjectShortName">ROM_HALF</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/PROC_HALF" type="other">
+      <obj_property name="ElementShortName">PROC_HALF</obj_property>
+      <obj_property name="ObjectShortName">PROC_HALF</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/NUM_TRAMAS" type="other">
+      <obj_property name="ElementShortName">NUM_TRAMAS</obj_property>
+      <obj_property name="ObjectShortName">NUM_TRAMAS</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_rom_fifo_qam_ofdm_ifft_cp_top/TOTAL_SALIDAS" type="other">
+      <obj_property name="ElementShortName">TOTAL_SALIDAS</obj_property>
+      <obj_property name="ObjectShortName">TOTAL_SALIDAS</obj_property>
+   </wvobject>
+</wave_config>

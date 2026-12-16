@@ -1,0 +1,26 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Nov  5 21:51:26 2026
+| Host         : [redacted]
+| Command      : report_clock_interaction -file ./interaccion_relojes_cordic_ip.rpt
+| Design       : rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top
+| Device       : 7vx485t-ffg1157
+| Speed File   : -1  PRODUCTION 1.12 2014-09-11
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                            WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock              
+From Clock    To Clock      Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints              
+------------  ------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -----------------------  
+clk_proc      clk_proc      rise - rise    -6.93  -622.22           98        26955             4.72  Clean                Timed                    
+clk_proc      clk_rom       rise - rise     4.08     0.00            0           12             4.72  Ignored              Max Delay Datapath Only  
+clk_rom       clk_proc      rise - rise    17.22     0.00            0           12            17.86  Ignored              Max Delay Datapath Only  
+clk_rom       clk_rom       rise - rise    14.39     0.00            0          222            17.86  Clean                Timed                    
+
+

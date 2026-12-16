@@ -1,0 +1,631 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Thu Nov  5 23:17:27 2026
+| Host         : [redacted]
+| Command      : report_methodology -file ./resultados/metodologia_final.rpt
+| Design       : rom_fifo_qam_ofdm_phase_cordic_ip_bytes_top
+| Device       : xc7vx485tffg1157-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 119
++-----------+----------+--------------------------------------------+--------+
+| Rule      | Severity | Description                                | Checks |
++-----------+----------+--------------------------------------------+--------+
+| SYNTH-6   | Warning  | Timing of a RAM block might be sub-optimal | 1      |
+| TIMING-18 | Warning  | Missing input or output delay              | 118    |
++-----------+----------+--------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+SYNTH-6#1 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance TX_CHANNEL_RX_EXTRACT/TX/TX_IFFT/U_TX_OFDM/U_ROM_FIFO_QAM/FRONTEND_U/ROM_FIFO_U/ROM_U/data_out_reg, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on byte_ready relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An input delay is missing on rst relative to the rising and/or falling clock edge(s) of clk_proc, clk_rom.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[0] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[1] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[2] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[3] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[4] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[5] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[6] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An output delay is missing on byte_data[7] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#11 Warning
+Missing input or output delay  
+An output delay is missing on byte_last relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#12 Warning
+Missing input or output delay  
+An output delay is missing on byte_valid relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#13 Warning
+Missing input or output delay  
+An output delay is missing on bytes_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#14 Warning
+Missing input or output delay  
+An output delay is missing on cordic_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#15 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[0] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#16 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[10] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#17 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[11] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#18 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[12] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#19 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[13] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#20 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[14] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#21 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[15] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#22 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[16] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#23 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[17] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#24 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[18] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#25 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[19] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#26 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[1] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#27 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[20] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#28 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[21] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#29 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[22] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#30 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[23] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#31 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[2] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#32 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[3] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#33 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[4] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#34 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[5] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#35 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[6] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#36 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[7] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#37 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[8] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#38 Warning
+Missing input or output delay  
+An output delay is missing on correct_i[9] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#39 Warning
+Missing input or output delay  
+An output delay is missing on correct_last relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#40 Warning
+Missing input or output delay  
+An output delay is missing on correct_pilot relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#41 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[0] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#42 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[10] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#43 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[11] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#44 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[12] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#45 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[13] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#46 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[14] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#47 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[15] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#48 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[16] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#49 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[17] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#50 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[18] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#51 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[19] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#52 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[1] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#53 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[20] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#54 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[21] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#55 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[22] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#56 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[23] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#57 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[2] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#58 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[3] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#59 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[4] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#60 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[5] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#61 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[6] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#62 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[7] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#63 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[8] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#64 Warning
+Missing input or output delay  
+An output delay is missing on correct_q[9] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#65 Warning
+Missing input or output delay  
+An output delay is missing on correct_ready relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#66 Warning
+Missing input or output delay  
+An output delay is missing on correct_valid relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#67 Warning
+Missing input or output delay  
+An output delay is missing on cp_rem_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#68 Warning
+Missing input or output delay  
+An output delay is missing on error_protocol relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#69 Warning
+Missing input or output delay  
+An output delay is missing on extract_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#70 Warning
+Missing input or output delay  
+An output delay is missing on extract_pilot relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#71 Warning
+Missing input or output delay  
+An output delay is missing on extract_ready relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#72 Warning
+Missing input or output delay  
+An output delay is missing on extract_valid relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#73 Warning
+Missing input or output delay  
+An output delay is missing on fft_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#74 Warning
+Missing input or output delay  
+An output delay is missing on fifo_overflow relative to the rising and/or falling clock edge(s) of clk_rom.
+Related violations: <none>
+
+TIMING-18#75 Warning
+Missing input or output delay  
+An output delay is missing on fifo_underflow relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#76 Warning
+Missing input or output delay  
+An output delay is missing on nibble_data[0] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#77 Warning
+Missing input or output delay  
+An output delay is missing on nibble_data[1] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#78 Warning
+Missing input or output delay  
+An output delay is missing on nibble_data[2] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#79 Warning
+Missing input or output delay  
+An output delay is missing on nibble_data[3] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#80 Warning
+Missing input or output delay  
+An output delay is missing on nibble_last relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#81 Warning
+Missing input or output delay  
+An output delay is missing on nibble_ready relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#82 Warning
+Missing input or output delay  
+An output delay is missing on nibble_valid relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#83 Warning
+Missing input or output delay  
+An output delay is missing on phase_channel_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#84 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[0] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#85 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[10] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#86 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[11] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#87 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[12] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#88 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[13] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#89 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[14] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#90 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[15] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#91 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[16] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#92 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[17] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#93 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[18] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#94 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[19] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#95 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[1] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#96 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[20] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#97 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[21] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#98 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[22] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#99 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[23] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#100 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[24] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#101 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[25] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#102 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[26] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#103 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[27] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#104 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[28] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#105 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[29] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#106 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[2] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#107 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[30] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#108 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[31] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#109 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[3] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#110 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[4] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#111 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[5] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#112 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[6] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#113 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[7] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#114 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[8] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#115 Warning
+Missing input or output delay  
+An output delay is missing on phase_q16[9] relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#116 Warning
+Missing input or output delay  
+An output delay is missing on phase_valid relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#117 Warning
+Missing input or output delay  
+An output delay is missing on qam_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+TIMING-18#118 Warning
+Missing input or output delay  
+An output delay is missing on tx_done relative to the rising and/or falling clock edge(s) of clk_proc.
+Related violations: <none>
+
+

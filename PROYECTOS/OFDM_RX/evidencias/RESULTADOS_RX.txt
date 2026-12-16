@@ -1,0 +1,23 @@
+OFDM_RX - VALIDACION FUNCIONAL
+Vivado 2026.1
+
+SNR 5 dB:
+Muestras: 3440
+Bytes: 1024
+Fases: 43
+Bits erroneos: 1640
+Pixeles erroneos: 855
+BER: 0.2001953125
+Errores de protocolo: 0
+
+SNR 20 dB:
+Muestras: 3440
+Bytes: 1024
+Fases: 43
+Bits erroneos: 15
+Pixeles erroneos: 13
+BER: 0.0018310546875
+Errores de protocolo: 0
+
+Nota: a 5 dB puede existir clipping numerico.
+La ausencia de errores de protocolo no excluye clipping.

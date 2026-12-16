@@ -1,0 +1,10 @@
+bytes_rx_cordic_ip_vivado.csv: 0/8192 bits; BER=0.000000%; 0 differing pixels
+t8_bytes_cordic_ip_05.csv: 1640/8192 bits; BER=20.019531%; 855 differing pixels
+t8_bytes_cordic_ip_10.csv: 774/8192 bits; BER=9.448242%; 569 differing pixels
+t8_bytes_cordic_ip_15.csv: 208/8192 bits; BER=2.539062%; 177 differing pixels
+t8_bytes_cordic_ip_20.csv: 15/8192 bits; BER=0.183105%; 13 differing pixels
+t8_bytes_cordic_ip_25.csv: 0/8192 bits; BER=0.000000%; 0 differing pixels
+t8_bytes_cordic_ip_30.csv: 0/8192 bits; BER=0.000000%; 0 differing pixels
+t8_bytes_cordic_ip_05.csv: 1640/8192 bits; BER=20.019531%; 855 differing pixels
+t8_bytes_cordic_ip_20.csv: 15/8192 bits; BER=0.183105%; 13 differing pixels
+All stored byte traces verified. This is not a new RTL simulation.
